@@ -1,0 +1,24 @@
+{
+  "name": "whatsapp-store-zaileys",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp Store Bot Advanced with Zaileys, H2H.ID, SMM, PPOB, wallet and Neobrutalism dashboard",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "check": "node --check src/index.js && node --check src/bot.js && node --check src/services/h2h.js && node --check src/services/catalog.js && node --check src/services/wallet.js && node --check src/services/commerce.js && node --check src/utils/store.js && node --check src/utils/security.js && node --check public/app.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "zaileys": "^4.24.0",
+    "express": "^5.1.0",
+    "dotenv": "^16.4.7",
+    "helmet": "^8.1.0",
+    "express-rate-limit": "^8.0.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
