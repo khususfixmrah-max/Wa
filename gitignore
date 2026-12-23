@@ -1,0 +1,6 @@
+node_modules/
+.env
+.zaileys/
+data/*.json
+*.log
+.DS_Store
